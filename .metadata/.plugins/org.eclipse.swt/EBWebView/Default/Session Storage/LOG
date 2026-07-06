@@ -1,3 +1,2 @@
-2026/07/03-10:14:55.277 46e4 Reusing MANIFEST C:\E-CommercialApplication\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/MANIFEST-000001
-2026/07/03-10:14:55.297 46e4 Recovering log #3
-2026/07/03-10:14:55.304 46e4 Reusing old log C:\E-CommercialApplication\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/000003.log 
+2026/07/06-16:10:19.347 3274 Creating DB C:\E-CommercialApplication\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage since it was missing.
+2026/07/06-16:10:19.412 3274 Reusing MANIFEST C:\E-CommercialApplication\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/MANIFEST-000001
